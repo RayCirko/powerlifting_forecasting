@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Raw data files
+data/raw/
+
+# Processed large datasets
+data/processed/*.csv
+
+# Mac system files
+.DS_Store

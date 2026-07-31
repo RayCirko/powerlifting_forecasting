@@ -1,0 +1,18 @@
+{
+    "model": "XGBoost Regression",
+    "features": [
+        "prev_total",
+        "best_previous_total",
+        "prev_squat",
+        "prev_bench",
+        "prev_deadlift",
+        "competition_number",
+        "years_active",
+        "days_since_previous_competition",
+        "prev_bodyweight"
+    ],
+    "target": "TotalKg",
+    "n_estimators": 200,
+    "max_depth": 6,
+    "learning_rate": 0.05
+}
