@@ -1,4 +1,5 @@
 # Strength Performance Intelligence System
+![Python](https://img.shields.io/badge/python-3.13.14-blue)
 
 An end-to-end machine learning platform for forecasting powerlifting performance and exploring athlete progression trends using more than four million competition records from the OpenPowerlifting database.
 
@@ -200,10 +201,4 @@ docker run -p 8501:8501 powerlifting-forecasting
 
 ## Author
 
-**Ray Cirko**
-
-Mechanical Engineer → Product Quality Engineer → Data Scientist
-
-Master of Science in Data Science (in progress)
-
-University of Colorado Boulder
+**Ray Cirko** 
