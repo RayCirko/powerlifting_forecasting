@@ -19,4 +19,4 @@ data/processed/*.csv
 
 # Parquet Ignore
 data/processed/*.parquet
-!data/processed/modeling_dataset_zstd.parquet
+!data/processed/app_dataset.parquet

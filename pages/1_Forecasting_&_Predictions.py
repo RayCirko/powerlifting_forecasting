@@ -60,7 +60,7 @@ explainer = joblib.load("models/shap_explainer.pkl")
 # ---------------------------------------------------
 
 data = pd.read_parquet(
-    "data/processed/modeling_dataset_zstd.parquet"
+    "data/processed/app_dataset.parquet"
 )
 
 data = data.sort_values("Date")
