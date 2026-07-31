@@ -16,3 +16,7 @@ data/processed/*.csv
 
 # Mac system files
 .DS_Store
+
+# Parquet Ignore
+data/processed/*.parquet
+!data/processed/modeling_dataset_zstd.parquet

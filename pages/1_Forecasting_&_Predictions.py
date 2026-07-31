@@ -59,9 +59,8 @@ explainer = joblib.load("models/shap_explainer.pkl")
 # Load Data
 # ---------------------------------------------------
 
-data = pd.read_csv(
-    "data/processed/modeling_dataset.csv",
-    parse_dates=["Date"]
+data = pd.read_parquet(
+    "data/processed/modeling_dataset_zstd.parquet"
 )
 
 data = data.sort_values("Date")
